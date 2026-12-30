@@ -13,7 +13,7 @@ plugins {
 }
 
 android {
-    compileSdk = 36
+    compileSdk = 37
     namespace = "hn.single.network"
     defaultConfig {
         minSdk = 24
